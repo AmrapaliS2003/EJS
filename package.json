@@ -1,0 +1,25 @@
+{
+  "name": "ejs",
+  "version": "1.0.0",
+  "description": "How actually EJS works.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmrapaliS2003/EJS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AmrapaliS2003/EJS/issues"
+  },
+  "homepage": "https://github.com/AmrapaliS2003/EJS#readme",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}

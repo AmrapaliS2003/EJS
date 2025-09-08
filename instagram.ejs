@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+</head>
+<body>
+    <h1>welcome to the page of <%= username %> </h1>
+   <% if(username=="amrapali") {%>
+        <h1>Account deleted</h1>
+   <% }%>
+    <button>follow</button>
+    <button>Message</button>
+    <h2>followers of the above username</h2>
+    <ul>
+       <% for(follower of followers) {%>
+        <li><%= follower %></li>
+    <%}%>
+    </ul>
+    <p>
+        Followers:<%=data.followers%> &nbsp;&nbsp;&nbsp;&nbsp; Following:<%=data.followwing%>
+    </p>
+    <hr />
+    <%for(let post of data.posts)
+    {%>
+        <img src="post.image" alt="some img">
+        <p>
+            Likes : <%= data.followers %> &nbsp;&nbsp;&nbsp;&nbsp; <%=data.following%>
+        </p>
+    <%}%>
+</body>
+</html>
